@@ -47,9 +47,9 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: fish-shop/install-fish-shell@b93ff71cb0566d1d461927fd0f182ae7a777a8d6 # v2.1.36
-      - uses: fish-shop/indent-check@73078636eddc9a17cafcf779ba5d49924c196e21 # v2.2.127
-      - uses: fish-shop/syntax-check@8ab25d368e519c70da7270bd91bec6d0aed433bb # v2.2.125
+      - uses: fish-shop/install-fish-shell@31111fa6eb327c8cab72ea9b3b7cca4c27b9c076 # v2.1.38
+      - uses: fish-shop/indent-check@e5f338ce940d3271791e4ebc7390a28e5639d97f # v2.2.129
+      - uses: fish-shop/syntax-check@e73305a5340afe528f22242e1648db241279f9d4 # v2.2.127
       - uses: fish-shop/install-plugin@39273f573fdcbb30892834e1d5b75e3727b10d03 # v2.3.129
         with:
           plugin-manager: fisher
