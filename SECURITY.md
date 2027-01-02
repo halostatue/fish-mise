@@ -1,4 +1,4 @@
-# Fish-Mise Security Policy
+# `fish-mise` Security Policy
 
 ## LLM-Generated Security Report Policy
 

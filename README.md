@@ -3,7 +3,7 @@
 [![Version][version]](https://github.com/halostatue/fish-mise/releases)
 [![MIT](https://img.shields.io/badge/licence-MIT-blue?style=for-the-badge "MIT")](https://github.com/halostatue/fish-mise/blob/main/LICENCE.md)
 
-A mostly unopinionated [fish shell][fish shell] plugin for [mise][mise].
+A [fish shell][fish shell] plugin for [mise][mise].
 
 This plugin is _not required_ with Homebrew installation of mise, because it
 installs a default activation script in `vendor_conf.d`. To prevent conflicts,
