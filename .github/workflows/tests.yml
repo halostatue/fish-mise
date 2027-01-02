@@ -27,12 +27,16 @@ jobs:
           egress-policy: block
           allowed-endpoints: >
             _http._tcp.azure.archive.ubuntu.com:443
+            _http._tcp.us-east-1.ec2.archive.ubuntu.com:443
+            _https._tcp.archive.ubuntu.com:443
             _https._tcp.esm.ubuntu.com:443
             _https._tcp.motd.ubuntu.com:443
             _https._tcp.packages.microsoft.com:443
             _https._tcp.ppa.launchpadcontent.net:443
+            _https._tcp.security.ubuntu.com:443
             api.github.com:443
             api.launchpad.net:443
+            archive.ubuntu.com:443
             azure.archive.ubuntu.com:80
             esm.ubuntu.com:443
             github.com:443
@@ -41,6 +45,8 @@ jobs:
             ppa.launchpadcontent.net:443
             raw.githubusercontent.com:443
             registry.npmjs.org:443
+            security.ubuntu.com:443
+            us-east-1.ec2.archive.ubuntu.com:443
 
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
